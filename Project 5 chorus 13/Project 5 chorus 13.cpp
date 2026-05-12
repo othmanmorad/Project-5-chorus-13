@@ -10,7 +10,7 @@ int main()
 	MyQueue.push(3);
 	MyQueue.push(4);
 
-	cout << "\nQueue After Adding 4 Items: ";
+	cout << "\nQueue After Adding 4 Items : ";
 	MyQueue.Print();
 
 	cout << "\nQueue Size : " << MyQueue.Size();
